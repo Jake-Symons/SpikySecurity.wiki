@@ -1,6 +1,0 @@
-This is for educational purposes only, the product is not avalible currently on the commerical market.
-
-Welcome to Spiky Security Wiki! 
-
-Spiky Security(https://spikysecurity.co.uk) is a security firm specalizing in IoT and customizable home security systems. Currently, this repository contains code for our first project, a customizable Raspberry Pi Home Security System.
-
