@@ -1,11 +1,8 @@
-!!NOTICE!!
-This product is for A Level coursework and therefore this repository serves as display purposes only. The product is not available to be purchased commercially at the moment and we do not respond to any enquiries about the product unless they are from people involved in the coursework project.
-
 =Welcome to Spiky Security!=
 
 ==About Us==
 
-We are a small firm specializing in security and IoT devices. Our current product offers a customizable home security system. Using a Raspberry Pi as a low powered alternative to modern security cameras, our solutions offer you the chance to have whatever features you wish for the camera such as image detection.
+We are a small firm specializing in security and IoT devices. Our current product offers a custom home security systems. Using a Raspberry Pi as a low powered alternative to modern security cameras, our solutions offer you the chance to have whatever features you wish for the camera such as image detection.
 
 Our software can be remotely accessed through our secure website (https://spikysecurity.co.uk) where you can view your camera to have peace of mind.
 
